@@ -31,11 +31,9 @@ with tests, and add a short section to this README about what you built.
 `GET`/`POST /api/saved` and `DELETE /api/saved/:jobId`. Saved jobs are kept in
 `saved.json`, so they survive reloads and server restarts.
 
-**Run it.** `npm start`, then open http://localhost:3000. Tests: `npm test`.
+**Run it.** `npm.cmd start`, then open http://localhost:3000. Tests: `npm.cmd test`.
 
-**One decision.** The file holds job ids, not copies of jobs. Job details then
+The file holds job ids, not copies of jobs. Job details then
 come from `jobs.json` only, so a saved job can't go out of date. A job that is
 taken down simply stops appearing in the list.
 
-**What I would do next.** Give each student their own list (today everyone
-shares one), then move to a database if more than one server process is needed.
